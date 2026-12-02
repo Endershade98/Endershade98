@@ -1,59 +1,174 @@
-# **Hello there, I'm Nunzio**
-Backend Developer focused on solving **real-world system problems**.
 
-I design and build backend systems that need to be:
-- reliable under failure
-- scalable under load
-- consistent across multiple services
+# Nunzio De Cicco
 
----
+**Backend Software Engineer | Distributed Systems | Reliability & Performance**
 
-## Problems I Work On
+I build backend software with a focus on correctness, reliability, and maintainability.
 
-- Preventing **duplicate or inconsistent events** in async systems  
-- Designing **idempotent workflows** for distributed services  
-- Synchronizing data between **internal systems and external APIs (CRM)**  
-- Handling **real-time data streaming** from IoT devices  
-- Managing **state-based workflows** (user onboarding, funnels, automation)  
-- Ensuring **fault tolerance** with retries, timeouts and background jobs  
+My engineering interests include asynchronous systems, service-to-service communication, network infrastructure, and the challenges involved in building reliable software under concurrent workloads and partial failures.
+
+I work primarily with Python, Node.js, and C++17, combining backend application development with systems-level programming.
 
 ---
 
-## How I Approach Them
+## Engineering Focus
 
-- Event-driven architectures (Redis Pub/Sub, messaging patterns)  
-- Async processing (Celery, background workers)  
-- Real-time communication (WebSocket, MQTT)  
-- Transaction management and data consistency  
-- Layered architecture and separation of concerns  
-
----
-
-## What I've Built
-
-- Multi-channel notification systems (push, email, WebSocket, SMS)  
-- Real-time energy data platform (IoT + streaming pipeline)  
-- CRM integrations with bidirectional synchronization and webhooks  
-- Automated user workflows with state machines and async tasks  
+- **Distributed Systems** — event-driven architectures, idempotency, message processing, and data consistency.
+- **Backend Infrastructure** — asynchronous HTTP services, API design, caching, rate limiting, and service communication.
+- **Reliability Engineering** — timeout management, retry strategies, failure handling, and automated testing.
+- **Systems & Networking** — Linux networking, packet processing, connection tracking, and state machines.
+- **Software Architecture** — separation of concerns, explicit domain boundaries, and testable application design.
+- **Performance Engineering** — efficient I/O, concurrency, resource management, and reproducible performance evaluation.
 
 ---
 
-## Tech Stack
+## Featured Engineering Projects
 
-**Backend**: Django, FastAPI, Node  
-**Async & Messaging**: Celery, Redis, MQTT  
-**Real-time**: WebSocket (Django Channels)  
-**DB**: PostgreSQL, MySQL
-**Infra**: Docker  
-**Architecture**: Microservices, Event-driven, Layered  
+### Backend Infrastructure
+
+#### [FastAPI Proxy Server](https://github.com/Endershade98/fastapi-proxy-server)
+
+An asynchronous HTTP proxy built with FastAPI, designed to explore traffic management, upstream communication, caching, and resilience patterns.
+
+**Engineering highlights:**
+
+- Asynchronous HTTP requests using HTTPX.
+- Redis-backed response caching and rate limiting.
+- Retry policies with exponential backoff.
+- Upstream timeout and error handling.
+- Unit, integration, and end-to-end test suites.
+- Docker-based development environment.
+
+**Stack:** Python · FastAPI · HTTPX · Redis · Docker · Pytest
 
 ---
 
-## Connect
+### Systems & Networking
 
-- [LinkedIn](https://www.linkedin.com/in/nunzio-de-cicco)  
-- [Mail](mailto:decicconunzio@gmail.com)
+#### [Raspberry Network Guardian](https://github.com/Endershade98/raspberry-network-guardian)
+
+A Linux network monitoring engine written in modern C++17, implementing a packet processing pipeline from raw socket capture to stateful TCP connection tracking.
+
+**Engineering highlights:**
+
+- Low-level packet capture using Linux raw sockets.
+- Network protocol parsing and domain model mapping.
+- Stateful TCP connection tracking.
+- Explicit state machine representation.
+- Layered architecture with isolated infrastructure components.
+- Unit, integration, and end-to-end test suites.
+- CMake-based build system, sanitizers, and coverage tooling.
+
+**Stack:** C++17 · Linux · TCP/IP · CMake · GoogleTest · Docker
 
 ---
 
-> I’m interested in backend systems where correctness, reliability and scalability actually matter.
+## Projects in Development
+
+### AI Infrastructure
+
+#### [EcoRouter-LLM](https://github.com/Endershade98/ecorouter-llm)
+
+**Status:** Work in Progress
+
+An LLM routing backend under development, focused on cost-aware inference, provider selection, and resilience.
+
+The current repository establishes the Python project structure, architectural boundaries, development tooling, and initial test infrastructure.
+
+**Planned engineering scope:**
+
+- Constraint-based model selection and routing.
+- Cost-aware inference policies.
+- Provider fallback and cumulative request deadlines.
+- Tenant isolation and usage accounting.
+- Structured logging and operational metrics.
+
+**Current tooling:** Python · Pytest · Ruff · Mypy
+
+---
+
+### Real-Time Systems & Client Integration
+
+#### [React Chat Web](https://github.com/Endershade98/react-chat-web)
+
+**Status:** Work in Progress
+
+A React and TypeScript frontend intended to support a real-time messaging backend.
+
+The current implementation includes application routing, initial chat interfaces, UI tests, and documented backend integration requirements.
+
+Backend communication and real-time event integration are planned for subsequent development increments.
+
+**Stack:** React · TypeScript · Vite · ESLint
+
+---
+
+## Backend Engineering Experience
+
+My backend development experience and engineering interests include:
+
+- Multi-channel notification workflows across push, email, WebSocket, and SMS.
+- Asynchronous processing and background job orchestration.
+- Real-time IoT data ingestion and streaming workflows.
+- External API and CRM integrations, including webhooks and bidirectional synchronization.
+- State-based workflows and automated business processes.
+- Transaction management, idempotency, and data consistency.
+
+These areas inform my approach to designing backend systems and developing my public engineering projects.
+
+---
+
+## Technical Stack
+
+| Domain | Technologies |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript, C++17 |
+| Backend | FastAPI, Django, Node.js |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Caching & Messaging | Redis, Redis Pub/Sub, Celery, MQTT |
+| Networking & Real-Time | HTTP, TCP/IP, WebSocket, Django Channels, Linux Raw Sockets |
+| Infrastructure | Docker, Docker Compose, Linux |
+| Testing & Code Quality | Pytest, GoogleTest, Ruff, Mypy, ESLint |
+| Build & Development | Git, CMake, Make |
+
+---
+
+## Engineering Principles
+
+**Correctness before optimization.**  
+Preserve domain invariants and predictable system behavior before introducing performance improvements.
+
+**Failures are part of the system.**  
+Design with timeouts, unavailable dependencies, duplicate events, and partial failures in mind.
+
+**Architecture should serve the problem.**  
+Introduce abstractions and distributed components when they solve concrete engineering requirements.
+
+**Performance should be measured.**  
+Evaluate latency, throughput, and resource consumption through reproducible experiments rather than assumptions.
+
+**Quality should be verifiable.**  
+Use automated tests, explicit contracts, and reproducible development environments to validate system behavior.
+
+---
+
+## Current Engineering Direction
+
+I am currently developing my expertise in:
+
+- Distributed system design and consistency models.
+- Reliable event-driven architectures.
+- Concurrent and asynchronous backend services.
+- Performance profiling and load testing.
+- Observability and automated delivery pipelines.
+- Cost-aware AI infrastructure.
+
+My goal is to contribute to engineering teams building reliable backend services and infrastructure where correctness, performance, and operational quality matter.
+
+---
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/nunzio-de-cicco)
+- [Email](mailto:decicconunzio@gmail.com)
+
