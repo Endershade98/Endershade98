@@ -43,21 +43,24 @@ An asynchronous HTTP proxy built with FastAPI, designed to explore traffic manag
 
 ---
 
+
 ### Systems & Networking
 
 #### [Raspberry Network Guardian](https://github.com/Endershade98/raspberry-network-guardian)
 
-A Linux network monitoring engine written in modern C++17, implementing a packet processing pipeline from raw socket capture to stateful TCP connection tracking.
+A Linux network monitoring prototype written in C++17, exploring raw socket packet capture, binary protocol parsing, and stateful TCP flow processing.
 
 **Engineering highlights:**
 
-- Low-level packet capture using Linux raw sockets.
-- Network protocol parsing and domain model mapping.
-- Stateful TCP connection tracking.
-- Explicit state machine representation.
-- Layered architecture with isolated infrastructure components.
-- Unit, integration, and end-to-end test suites.
-- CMake-based build system, sanitizers, and coverage tooling.
+- Low-level packet capture using Linux AF_PACKET sockets.
+- Ethernet, IPv4, and TCP header parsing.
+- Explicit packet-to-domain mapping.
+- Hash-based connection tracking and simplified TCP state transitions.
+- Dedicated capture thread and explicit resource lifecycle management.
+- Unit, integration, and end-to-end test infrastructure.
+- CMake, GoogleTest, and memory diagnostics tooling.
+
+The complete packet processing pipeline is currently assembled in integration tests. Runtime integration, parser hardening, and performance evaluation are ongoing development objectives.
 
 **Stack:** C++17 · Linux · TCP/IP · CMake · GoogleTest · Docker
 
